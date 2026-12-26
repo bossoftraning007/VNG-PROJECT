@@ -19,7 +19,7 @@
   }
 
   function galleryCard(item, index) {
-    return '<figure class="media reveal gallery__card" data-id="' + esc(item.id) + '">' +
+    return '<figure class="media gallery__card" data-id="' + esc(item.id) + '">' +
       '<img src="' + esc(item.src) + '" alt="' + esc(item.caption) + '" loading="lazy" onerror="this.style.opacity=0.3">' +
       '<figcaption class="media__tag">' + esc(item.caption) +
       (item.date ? ' <span style="opacity:.6">' + fmtDate(item.date) + '</span>' : '') +
