@@ -47,7 +47,7 @@
     { id: 'g-fb-2', src: 'images/layout-map.png', caption: 'Sanctioned DTCP layout map — 280 plots', date: '2025-01-01', type: 'image' },
     { id: 'g-fb-3', src: 'images/investment.jpg', caption: 'Investment case study — dual returns', date: '2025-01-01', type: 'image' },
     { id: 'g-fb-4', src: 'images/brand-hero.jpg', caption: 'Planted, serviced, permitted — site overview', date: '2025-01-01', type: 'image' },
-    { id: 'g-fb-5', src: 'images/about-team.jpg', caption: 'VNG Projects team on site review', date: '2025-01-01', type: 'image' }
+    { id: 'g-fb-5', src: 'images/about-team.jpg', caption: 'VNG Projects team on site review', date: '2025-01-01', type: 'image' },
     { id: 'g-fb-6', src: 'projects/raigiri/images/raigiri-cover.jpg', caption: 'Fortune Highway @ Raigiri - Cover', date: '2025-01-01', type: 'image' },
     { id: 'g-fb-7', src: 'projects/raigiri/images/raigiri-gallery-1.jpg', caption: 'Fortune Highway @ Raigiri - Site overview', date: '2025-01-01', type: 'image' },
     { id: 'g-fb-8', src: 'projects/raigiri/images/raigiri-gallery-2.jpg', caption: 'Fortune Highway @ Raigiri - Entrance arch', date: '2025-01-01', type: 'image' },
