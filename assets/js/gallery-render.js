@@ -48,6 +48,11 @@
     { id: 'g-fb-3', src: 'images/investment.jpg', caption: 'Investment case study — dual returns', date: '2025-01-01', type: 'image' },
     { id: 'g-fb-4', src: 'images/brand-hero.jpg', caption: 'Planted, serviced, permitted — site overview', date: '2025-01-01', type: 'image' },
     { id: 'g-fb-5', src: 'images/about-team.jpg', caption: 'VNG Projects team on site review', date: '2025-01-01', type: 'image' }
+    { id: 'g-fb-6', src: 'projects/raigiri/images/raigiri-cover.jpg', caption: 'Fortune Highway @ Raigiri - Cover', date: '2025-01-01', type: 'image' },
+    { id: 'g-fb-7', src: 'projects/raigiri/images/raigiri-gallery-1.jpg', caption: 'Fortune Highway @ Raigiri - Site overview', date: '2025-01-01', type: 'image' },
+    { id: 'g-fb-8', src: 'projects/raigiri/images/raigiri-gallery-2.jpg', caption: 'Fortune Highway @ Raigiri - Entrance arch', date: '2025-01-01', type: 'image' },
+    { id: 'g-fb-9', src: 'projects/raigiri/images/raigiri-gallery-3.jpg', caption: 'Fortune Highway @ Raigiri - Road layout', date: '2025-01-01', type: 'image' },
+    { id: 'g-fb-10', src: 'projects/raigiri/images/raigiri-gallery-4.jpg', caption: 'Fortune Highway @ Raigiri - Site perimeter', date: '2025-01-01', type: 'image' }
   ];
   const FALLBACK_POSTERS = [
     { id: 'p-fb-1', src: 'images/project-1-alair.jpg', title: 'Future Highway @ Alair', subtitle: 'DTCP Approved · RERA Registered · NH-163', body: 'Premium residential plots of 135–500 sq. yards at Sharajipet village, Alair Mandal, Yadadri-Bhongir. Base price ₹12,000 per sq. yard, negotiable. 280 plots with Srigandham sandalwood plantation, swimming pool and underground drainage.', cta: 'View Project', ctaLink: 'projects/future-highway-alair/', date: '2025-01-01', type: 'image' },
@@ -87,7 +92,10 @@
       const posters = await window.VNG_API.get('posters', []);
       if (posters && posters.length) {
         if (window.GalleryPosters) {
-          try { localStorage.setItem('vng_gallery_posters', JSON.stringify({ gallery: [], posters })); } catch (e) {}
+          try {
+            const existing = JSON.parse(localStorage.getItem('vng_gallery_posters') || '{}');
+            localStorage.setItem('vng_gallery_posters', JSON.stringify({ gallery: existing.gallery || [], posters }));
+          } catch (e) {}
         }
         renderPosters(document.querySelector('[data-posters]'));
       }
