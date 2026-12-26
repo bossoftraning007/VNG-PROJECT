@@ -61,7 +61,8 @@
 
   function renderGallery(container) {
     if (!container) return;
-    const items = (global.GalleryPosters && global.GalleryPosters.getGallery && global.GalleryPosters.getGallery()) || FALLBACK_GALLERY;
+    const g = (global.GalleryPosters && global.GalleryPosters.getGallery && global.GalleryPosters.getGallery()) || [];
+    const items = (g && g.length) ? g : FALLBACK_GALLERY;
     if (!items.length) {
       container.innerHTML = '<div class="empty-state">No gallery images yet. Ask the admin to add some.</div>';
       return;
